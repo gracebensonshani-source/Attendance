@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "120263889008",
+    "project_id": "attendance-70976",
+    "storage_bucket": "attendance-70976.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:120263889008:android:b7b274b6c365508e17e4b5",
+        "android_client_info": {
+          "package_name": "com.example.attendance"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "120263889008-37otf1sq7op4t7d6a2n4g7iudlv7v24j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWnk2UwnBJHCEM8_gTiqzkdOqRiCfaVzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "120263889008-37otf1sq7op4t7d6a2n4g7iudlv7v24j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:120263889008:android:0162a3027f3c6a0617e4b5",
+        "android_client_info": {
+          "package_name": "com.exanple.Attendance"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "120263889008-37otf1sq7op4t7d6a2n4g7iudlv7v24j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBWnk2UwnBJHCEM8_gTiqzkdOqRiCfaVzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "120263889008-37otf1sq7op4t7d6a2n4g7iudlv7v24j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

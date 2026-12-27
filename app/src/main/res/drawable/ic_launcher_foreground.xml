@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Clipboard Card Base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,26 C31.8,26 30,27.8 30,30 L30,78 C30,80.2 31.8,82 34,82 L74,82 C76.2,82 78,80.2 78,78 L78,30 C78,27.8 76.2,26 74,26 L34,26 Z" />
+
+    <!-- Top Clip Header -->
+    <path
+        android:fillColor="#0D47A1"
+        android:pathData="M44,21 C42.9,21 42,21.9 42,23 L42,27 C42,28.1 42.9,29 44,29 L64,29 C65.1,29 66,28.1 66,27 L66,23 C66,21.9 65.1,21 64,21 L44,21 Z" />
+
+    <!-- Text / List Row Placeholders -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M38,36 L70,36 L70,39 L38,39 Z" />
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M38,44 L58,44 L58,47 L38,47 Z" />
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M38,52 L64,52 L64,55 L38,55 Z" />
+
+    <!-- Circular Verified Checkmark Badge -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M60,65 C60,57.8 65.8,52 73,52 C80.2,52 86,57.8 86,65 C86,72.2 80.2,78 73,78 C65.8,78 60,72.2 60,65 Z" />
+
+    <!-- Checkmark Icon inside Badge -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M67,65 L71,69 L79,61 L77,59 L71,65 L69,63 Z" />
+
+</vector>

@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">Digital Attendance System</string>
+    <string name="app_subtitle">Fast &amp; Reliable Attendance Management</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_qr">QR &amp; Scan</string>
+    <string name="nav_records">Records</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_title">Welcome Back!</string>
+    <string name="quick_checkin">Quick Check-in</string>
+    <string name="today_summary">Today\'s Overview</string>
+    <string name="stat_present">Present</string>
+    <string name="stat_absent">Absent</string>
+    <string name="stat_late">Late</string>
+    <string name="stat_total">Total Entries</string>
+    <string name="recent_activity">Recent Activity</string>
+    <string name="public_holiday_info">Public Holiday &amp; API Info</string>
+    <string name="online_status">Online Status</string>
+    <string name="synced_with_firebase">Synced with Firebase Cloud</string>
+    <string name="offline_local_storage">Offline (Saved Locally)</string>
+    <string name="sync_now">Sync to Cloud</string>
+    <string name="last_updated">Last updated: %1$s</string>
+
+    <!-- QR & Camera -->
+    <string name="scan_title">Scan QR Code</string>
+    <string name="my_qr_title">My QR Code</string>
+    <string name="manual_checkin">Manual Check-in</string>
+    <string name="camera_permission_required">Camera permission is required to scan attendance QR codes.</string>
+    <string name="grant_permission">Grant Camera Permission</string>
+    <string name="checkin_success">Attendance marked successfully!</string>
+    <string name="participant_name">Participant Name / ID</string>
+    <string name="subject_or_session">Subject / Session</string>
+    <string name="select_status">Select Status</string>
+    <string name="notes_optional">Notes (Optional)</string>
+    <string name="submit_checkin">Save Attendance</string>
+    <string name="generate_qr">Generate Attendance QR</string>
+    <string name="enter_qr_content">Enter ID or Session Code</string>
+
+    <!-- Records -->
+    <string name="attendance_records">Attendance Log</string>
+    <string name="search_hint">Search by name or subject...</string>
+    <string name="filter_all">All</string>
+    <string name="export_csv">Export CSV Report</string>
+    <string name="share_report">Share Log</string>
+    <string name="no_records_found">No attendance records found.</string>
+    <string name="clear_records">Clear History</string>
+
+    <!-- Analytics -->
+    <string name="analytics_title">Attendance Analytics</string>
+    <string name="attendance_rate">Attendance Rate</string>
+    <string name="breakdown_chart">Status Breakdown</string>
+
+    <!-- Schedule -->
+    <string name="schedule_title">Class &amp; Event Timetable</string>
+    <string name="add_session">Add New Session</string>
+    <string name="session_title">Session / Class Title</string>
+    <string name="session_time">Scheduled Time</string>
+    <string name="session_days">Days of Week</string>
+    <string name="enable_reminder">Notify before session</string>
+    <string name="no_schedules">No scheduled sessions found.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings &amp; Preferences</string>
+    <string name="language">Language / Lugha</string>
+    <string name="lang_english">English</string>
+    <string name="lang_kiswahili">Kiswahili</string>
+    <string name="app_theme">App Theme</string>
+    <string name="theme_system">System Default</string>
+    <string name="theme_light">Light Theme</string>
+    <string name="theme_dark">Dark Theme</string>
+    <string name="biometric_lock">Fingerprint / Biometric Lock</string>
+    <string name="biometric_desc">Require fingerprint to open app</string>
+    <string name="user_role">User Role</string>
+    <string name="role_student">Student / Participant</string>
+    <string name="role_admin">Teacher / Administrator</string>
+    <string name="biometric_prompt_title">Digital Attendance Security</string>
+    <string name="biometric_prompt_subtitle">Authenticate using fingerprint to unlock</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Widget -->
+    <string name="widget_title">Attendance Quick Summary</string>
+    <string name="widget_description">Shows today\'s attendance stats on your home screen.</string>
+</resources>

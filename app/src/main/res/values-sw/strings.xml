@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">Mfumo wa Mahudhurio</string>
+    <string name="app_subtitle">Usimamizi wa Mahudhurio wa Haraka na wa Uhakika</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Nyumbani</string>
+    <string name="nav_qr">Msimbo wa QR</string>
+    <string name="nav_records">Kumbukumbu</string>
+    <string name="nav_analytics">Takwimu</string>
+    <string name="nav_schedule">Ratiba</string>
+    <string name="nav_settings">Mipangilio</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_title">Karibu Tena!</string>
+    <string name="quick_checkin">Usajili wa Haraka</string>
+    <string name="today_summary">Muhtasari wa Leo</string>
+    <string name="stat_present">Waliopo</string>
+    <string name="stat_absent">Waliokosa</string>
+    <string name="stat_late">Waliochelewa</string>
+    <string name="stat_total">Jumla ya Usajili</string>
+    <string name="recent_activity">Matukio ya Hivi Karibuni</string>
+    <string name="public_holiday_info">Sikukuu za Umma na Mtandao</string>
+    <string name="online_status">Hali ya Mtandao</string>
+    <string name="synced_with_firebase">Imeoanishwa na Mtandao (Firebase)</string>
+    <string name="offline_local_storage">Nje ya Mtandao (Hifadhi ya Simu)</string>
+    <string name="sync_now">Oanisha na Mtandao</string>
+    <string name="last_updated">Mara ya mwisho: %1$s</string>
+
+    <!-- QR & Camera -->
+    <string name="scan_title">Soma Msimbo wa QR</string>
+    <string name="my_qr_title">Msimbo Wangu wa QR</string>
+    <string name="manual_checkin">Usajili wa Mkono</string>
+    <string name="camera_permission_required">Ruhusa ya kamera inahitajika kusoma msimbo wa QR wa mahudhurio.</string>
+    <string name="grant_permission">Ruhusu Kamera</string>
+    <string name="checkin_success">Mahudhurio yamesajiliwa kikamilifu!</string>
+    <string name="participant_name">Jina la Mtumiaji / Namba</string>
+    <string name="subject_or_session">Somo / Kipindi</string>
+    <string name="select_status">Chagua Hali</string>
+    <string name="notes_optional">Maelezo (Si Lazima)</string>
+    <string name="submit_checkin">Hifadhi Mahudhurio</string>
+    <string name="generate_qr">Tengeneza Msimbo wa QR</string>
+    <string name="enter_qr_content">Weka Namba au Msimbo wa Somo</string>
+
+    <!-- Records -->
+    <string name="attendance_records">Kumbukumbu za Mahudhurio</string>
+    <string name="search_hint">Tafuta kwa jina au somo...</string>
+    <string name="filter_all">Yote</string>
+    <string name="export_csv">Pakua Ripoti ya CSV</string>
+    <string name="share_report">Sambaza Ripoti</string>
+    <string name="no_records_found">Hakuna kumbukumbu za mahudhurio zilizopatikana.</string>
+    <string name="clear_records">Futa Kumbukumbu</string>
+
+    <!-- Analytics -->
+    <string name="analytics_title">Takwimu za Mahudhurio</string>
+    <string name="attendance_rate">Kiwango cha Mahudhurio</string>
+    <string name="breakdown_chart">Mchanganuo wa Hali</string>
+
+    <!-- Schedule -->
+    <string name="schedule_title">Ratiba ya Masomo na Vikao</string>
+    <string name="add_session">Ongeza Kipindi Kipya</string>
+    <string name="session_title">Jina la Somo / Kipindi</string>
+    <string name="session_time">Muda Iliyopangwa</string>
+    <string name="session_days">Siku za Wiki</string>
+    <string name="enable_reminder">Kumbusha kabla ya kipindi</string>
+    <string name="no_schedules">Hakuna ratiba zilizowekwa.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Mipangilio ya Programu</string>
+    <string name="language">Lugha / Language</string>
+    <string name="lang_english">Kiingereza</string>
+    <string name="lang_kiswahili">Kiswahili</string>
+    <string name="app_theme">Mandhari ya Programu</string>
+    <string name="theme_system">Chaguo la Simu</string>
+    <string name="theme_light">Mandhari Mwangaza</string>
+    <string name="theme_dark">Mandhari Giza</string>
+    <string name="biometric_lock">Alama ya Kidole / Biometrik</string>
+    <string name="biometric_desc">Hitaji alama ya kidole kufungua programu</string>
+    <string name="user_role">Wadhifa wa Mtumiaji</string>
+    <string name="role_student">Mwanafunzi / Mfanyakazi</string>
+    <string name="role_admin">Mwalimu / Msimamizi</string>
+    <string name="biometric_prompt_title">Ulinzi wa Mahudhurio</string>
+    <string name="biometric_prompt_subtitle">Thibitisha kwa alama ya kidole kufungua</string>
+    <string name="cancel">Ghairi</string>
+
+    <!-- Widget -->
+    <string name="widget_title">Muhtasari wa Mahudhurio</string>
+    <string name="widget_description">Inaonyesha takwimu za mahudhurio ya leo kwenye layar kuu.</string>
+</resources>
